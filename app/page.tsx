@@ -47,7 +47,30 @@ export default function Home() {
     CSS: "bg-[#F7F5F2] text-[#625B57] border-[#DED6D2]",
     JavaScript: "bg-[#F7F5F2] text-[#625B57] border-[#DED6D2]",
   }
+
   const works: Work[] = [{
+    workType: "client",
+    title: "土木・舗装工事業",
+    category: "Corporate Site",
+    image: "/civil.png",
+    popupImage: "/civil01.png",
+    href: "/works/civil",
+    description:
+      "求職者が興味を持てるよう、イラストや親しみやすい配色を取り入れ、\nスクロールに連動したパララックス演出など、遊び心のあるサイトを制作しました。",
+    tags: ["Design", "HTML", "CSS", "JavaScript"]
+  },
+  {
+    workType: "client",
+    title: "健康食品・化粧品",
+    category: "Corporate Site",
+    image: "/healthcare.png",
+    popupImage: "/healthcare01.png",
+    href: "/works/healthcare",
+    description:
+      "写真を主役としたナチュラルなデザインをベースに、ぼかしを用いたフェードインや写真のリビール演出、SVGアニメーションを取り入れ、シンプルながらも印象に残るサイトを制作しました。",
+    tags: ["Design", "HTML", "CSS", "JavaScript"]
+  },
+  {
     workType: "client",
     title: "建設業",
     category: "Corporate Site",
@@ -69,17 +92,7 @@ export default function Home() {
       "利用者やご家族に安心感が伝わるよう、写真を活かした親しみやすいデザインと、\n事業内容を分かりやすく伝える情報設計を意識して制作しました。",
     tags: ["Design", "HTML", "CSS", "JavaScript"],
   },
-  {
-    workType: "client",
-    title: "製造業",
-    category: "Corporate Site",
-    image: "/tbk.png",
-    popupImage: "/tbk01.png",
-    href: "/works/tbk",
-    description:
-      "製品情報・加工内容・採用情報を分かりやすく伝えることを目的に、\n情報整理と視認性を意識して制作しました。",
-    tags: ["Design", "HTML", "CSS", "JavaScript"]
-  },
+
   // {
 
   //   title: "体操クラブ",
@@ -178,30 +191,45 @@ export default function Home() {
       <button
         onClick={() => setSelectedWork(work)}
         className="
-          group h-full w-full text-left rounded-3xl border border-border bg-primary/70
+          group flex h-full w-full flex-col items-start
+          text-left rounded-3xl border border-border bg-primary/70
           p-5 transition-all duration-300 ease-out
           hover:-translate-y-1 hover:scale-[1.015]
           hover:border-primary hover:shadow-xl
           cursor-pointer will-change-transform
         "
       >
-        {/* ここから既存のカード内容をそのまま */}
-        <div className="mb-5 overflow-hidden rounded-xl">
+        {/* サムネイル */}
+        <div
+          className={`mb-5 w-full overflow-hidden rounded-xl ${work.workType === "personal"
+            ? "h-40 md:h-52 bg-white/70"
+            : ""
+            }`}
+        >
           <img
             src={work.image}
             alt={work.title}
-            className="h-40 w-full object-cover transition duration-500 group-hover:scale-[1.02] md:h-52"
+            className={`w-full transition-transform duration-500 ${work.workType === "personal"
+              ? "h-full object-cover object-center"
+              : `h-full object-cover ${work.title === "土木・舗装工事業"
+                ? "object-top"
+                : "object-center"
+              }`
+              }`}
           />
         </div>
 
+        {/* カテゴリー */}
         <p className="mb-2 text-xs uppercase tracking-[0.2em] text-muted">
           {work.category}
         </p>
 
+        {/* タイトル */}
         <h3 className="mb-3 text-lg font-semibold md:text-2xl">
           {work.title}
         </h3>
 
+        {/* タグ */}
         <div className="mb-4 flex flex-wrap gap-2">
           {work.tags.map((tag) => (
             <span
@@ -215,6 +243,7 @@ export default function Home() {
           ))}
         </div>
 
+        {/* 説明文 */}
         <p className="min-h-[72px] whitespace-pre-line text-sm leading-6 text-muted">
           {work.description}
         </p>

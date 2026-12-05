@@ -67,7 +67,7 @@ export default function Home() {
     popupImage: "/healthcare01.png",
     href: "/works/healthcare",
     description:
-      "写真を主役としたナチュラルなデザインをベースに、ぼかしを用いたフェードインや写真のリビール演出、SVGアニメーションを取り入れ、シンプルながらも印象に残るサイトを制作しました。",
+      "写真を主役としたナチュラルなデザインをベースに、ぼかしを用いたフェードインや\n写真のリビール演出、SVGアニメーションを取り入れ、シンプルながらも印象に残るサイトを制作しました。",
     tags: ["Design", "HTML", "CSS", "JavaScript"]
   },
   {

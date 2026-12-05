@@ -208,7 +208,8 @@ export default function Page() {
                                         </p>
 
                                         <h3 className="text-sm font-medium text-foreground md:text-base">
-                                            写真を主役としたデザイン
+                                            写真を主役とした
+                                            <br />デザイン
                                         </h3>
                                     </div>
 
@@ -235,7 +236,8 @@ export default function Page() {
                                         </p>
 
                                         <h3 className="text-sm font-medium text-foreground md:text-base">
-                                            ぼかしを用いたフェードイン
+                                            ぼかしを用いた
+                                            <br />フェードイン
                                         </h3>
                                     </div>
 
@@ -245,6 +247,7 @@ export default function Page() {
                                         <br />アニメーションを実装しました。
                                         <br />
                                         通常のフェードインとは異なる柔らかな動きを加えることで、
+                                        <br />
                                         サイト全体のナチュラルで落ち着いた雰囲気を
                                         引き立てるよう工夫しました。
                                     </p>
@@ -284,7 +287,9 @@ export default function Page() {
                                         </p>
 
                                         <h3 className="text-sm font-medium text-foreground md:text-base">
-                                            見出しのアニメーション
+                                            見出しの
+                                            <br />
+                                            アニメーション
                                         </h3>
                                     </div>
 
@@ -309,7 +314,8 @@ export default function Page() {
                                         </p>
 
                                         <h3 className="text-sm font-medium text-foreground md:text-base">
-                                            SVGによる線画アニメーション
+                                            SVGによる
+                                            <br />線画アニメーション
                                         </h3>
                                     </div>
 
@@ -334,7 +340,8 @@ export default function Page() {
                                         </p>
 
                                         <h3 className="text-sm font-medium text-foreground md:text-base">
-                                            タイポグラフィと余白設計
+                                            タイポグラフィと
+                                            <br />余白設計
                                         </h3>
                                     </div>
 
